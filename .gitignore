@@ -1,0 +1,17 @@
+# UE5 genererede filer
+FNAFPlusVR/Binaries/
+FNAFPlusVR/Build/
+FNAFPlusVR/DerivedDataCache/
+FNAFPlusVR/Intermediate/
+FNAFPlusVR/Saved/
+FNAFPlusVR/.vs/
+FNAFPlusVR/*.sln
+
+# Assets (for store til GitHub — gem lokalt)
+assets/
+
+# Screenshots
+Skærmbillede*.png
+
+# Claude settings (lokal)
+.claude/settings.local.json
